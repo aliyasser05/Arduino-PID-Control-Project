@@ -73,6 +73,10 @@ The target range is 0–140 RPM. In Open Loop the potentiometer sets PWM directl
 4. Open the Serial Plotter at **115200** baud.
 5. Turn the potentiometer and switch modes.
 
+## Results
+
+![Serial Plotter showing target RPM, actual RPM and PWM](images/serial-plotter.png)
+
 ## Limitations
 
 - Only encoder channel A is counted, so direction is not detected.
@@ -86,6 +90,15 @@ The target range is 0–140 RPM. In Open Loop the potentiometer sets PWM directl
 - Tuning gains from the Serial monitor
 - Recorded step-response comparison of P, PI and PID
 
-## Author
+## Team
 
-Ali Yasser · [GitHub](https://github.com/aliyasser05) · [LinkedIn](https://linkedin.com/in/ali-yasser-350799328)
+| Name | Contribution |
+|---|---|
+| Ali Yasser ([GitHub](https://github.com/aliyasser05) · [LinkedIn](https://linkedin.com/in/ali-yasser-350799328)) | Code and plots |
+| Haitham | Hardware, cabling and connections |
+| Fares | Hardware, cabling and connections |
+| Habiba Saber | Ideas |
+| Jana Sheriff | Ideas |
+| Habiba Hassan | Ideas |
+
+Alexandria National University, Faculty of Computers and Data Science
